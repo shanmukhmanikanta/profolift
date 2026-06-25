@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f0f8ff;
+        }
+
+        .container {
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin-bottom: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>🌦️ Weather App</h2>
+
+        <input type="text" id="city" placeholder="Enter City Name">
+        <br>
+
+        <button onclick="showWeather()">Get Weather</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function showWeather() {
+            let city = document.getElementById("city").value;
+            let result = document.getElementById("result");
+
+            if(city === "") {
+                result.innerHTML = "Please enter a city name!";
+            }
+            else {
+                result.innerHTML =
+                "<h3>" + city + "</h3>" +
+                "<p>Temperature: 30°C</p>" +
+                "<p>Condition: Sunny ☀️</p>";
+            }
+        }
+    </script>
+
+</body>
+</html>
